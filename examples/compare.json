@@ -1,0 +1,4 @@
+{"type": "compare", "title": "Choosing a platform",
+ "columns": [{"title": "Custom build", "items": ["Everything to write: auth, e-mail, PDF, admin", "Months before a first release"]},
+             {"title": "Dedicated LMS", "items": ["Learning only", "A second system for sales and billing", "Sync to maintain"]},
+             {"title": "Extend an ERP", "accent": true, "items": ["One database from sign-up to certificate", "Native modules reused", "Only the domain concepts to write"]}]}

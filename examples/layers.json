@@ -1,0 +1,6 @@
+{"type": "layers", "title": "Defence in depth",
+ "nodes": [{"label": "Network", "note": "only required ports open, automatic ban on repeated failures"},
+           {"label": "Transport", "note": "TLS everywhere, strict transport, content security policy"},
+           {"label": "Media access", "note": "signed token checked by the proxy before any file is served"},
+           {"label": "Application", "note": "server-side scoring, access rules per record", "accent": true},
+           {"label": "Data", "note": "database never exposed outside the internal network, backups"}]}

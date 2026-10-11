@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#C8A24A"/></marker><marker id="arrow-back" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#A32B2B"/></marker></defs>
+<rect width="100%" height="100%" fill="#F6F5F0"/>
+<text x="60" y="100" font-size="44" font-weight="600" fill="#0E1B3A">One supervisor, specialised agents</text>
+<polyline points="800.0,253.4 800.0,316.7 306.7,316.7 306.7,380.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="800.0,253.4 800.0,316.7 800.0,316.7 800.0,380.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="800.0,253.4 800.0,316.7 1293.3,316.7 1293.3,380.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="306.7,460.0 306.7,535.0 306.7,535.0 306.7,610.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="800.0,460.0 800.0,535.0 800.0,535.0 800.0,610.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="640.0" y="150.0" width="320.0" height="103.4" rx="14" fill="#0E1B3A" stroke="#0E1B3A" stroke-width="2"/>
+<text x="800.0" y="194.8" text-anchor="middle" font-size="24" font-weight="600" fill="#F6F5F0">Supervisor</text><text x="800.0" y="230.8" text-anchor="middle" font-size="18" fill="#F6F5F0" opacity="0.85">routes and checks</text>
+<rect x="146.7" y="380.0" width="320.0" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="306.7" y="427.8" text-anchor="middle" font-size="24" font-weight="600" fill="#0E1B3A">Researcher</text>
+<rect x="640.0" y="380.0" width="320.0" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="800.0" y="427.8" text-anchor="middle" font-size="24" font-weight="600" fill="#0E1B3A">Writer</text>
+<rect x="1133.3" y="380.0" width="320.0" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="1293.3" y="427.8" text-anchor="middle" font-size="24" font-weight="600" fill="#0E1B3A">Reviewer</text>
+<rect x="146.7" y="610.0" width="320.0" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="306.7" y="657.8" text-anchor="middle" font-size="24" font-weight="600" fill="#0E1B3A">Search tool</text>
+<rect x="640.0" y="610.0" width="320.0" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="800.0" y="657.8" text-anchor="middle" font-size="24" font-weight="600" fill="#0E1B3A">Docs tool</text>
+</svg>

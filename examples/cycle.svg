@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#C8A24A"/></marker><marker id="arrow-back" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#A32B2B"/></marker></defs>
+<rect width="100%" height="100%" fill="#F6F5F0"/>
+<text x="60" y="100" font-size="44" font-weight="600" fill="#0E1B3A">The agent loop</text>
+<polyline points="876.8,272.9 1122.0,442.1" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="1122.0,548.0 876.8,717.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="723.2,717.0 478.0,548.0" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<polyline points="478.0,442.1 723.2,272.9" fill="none" stroke="#C8A24A" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="650.0" y="167.1" width="300.0" height="105.9" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="800.0" y="213.8" text-anchor="middle" font-size="26" font-weight="600" fill="#0E1B3A">Act</text><text x="800.0" y="252.2" text-anchor="middle" font-size="18" fill="#5A6274" opacity="0.85">make a change</text>
+<rect x="1048.8" y="442.1" width="300.0" height="105.9" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="1198.8" y="488.8" text-anchor="middle" font-size="26" font-weight="600" fill="#0E1B3A">Observe</text><text x="1198.8" y="527.2" text-anchor="middle" font-size="18" fill="#5A6274" opacity="0.85">run checks, read results</text>
+<rect x="650.0" y="717.0" width="300.0" height="105.9" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="800.0" y="763.8" text-anchor="middle" font-size="26" font-weight="600" fill="#0E1B3A">Decide</text><text x="800.0" y="802.2" text-anchor="middle" font-size="18" fill="#5A6274" opacity="0.85">next move, or stop</text>
+<rect x="251.2" y="442.1" width="300.0" height="105.9" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="401.2" y="488.8" text-anchor="middle" font-size="26" font-weight="600" fill="#0E1B3A">Check</text><text x="401.2" y="527.2" text-anchor="middle" font-size="18" fill="#5A6274" opacity="0.85">goal met? terminate</text>
+</svg>

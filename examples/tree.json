@@ -1,0 +1,5 @@
+{"type": "tree", "title": "One supervisor, specialised agents",
+ "nodes": [{"id": "sup", "label": "Supervisor", "note": "routes and checks", "accent": true},
+           {"id": "res", "label": "Researcher", "parent": "sup"}, {"id": "wri", "label": "Writer", "parent": "sup"},
+           {"id": "rev", "label": "Reviewer", "parent": "sup"},
+           {"id": "web", "label": "Search tool", "parent": "res"}, {"id": "doc", "label": "Docs tool", "parent": "wri"}]}

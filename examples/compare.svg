@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#C8A24A"/></marker><marker id="arrow-back" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#A32B2B"/></marker></defs>
+<rect width="100%" height="100%" fill="#F6F5F0"/>
+<text x="60" y="100" font-size="44" font-weight="600" fill="#0E1B3A">Choosing a platform</text>
+<rect x="60.0" y="150.0" width="466.7" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="293.3" y="199.1" text-anchor="middle" font-size="28" font-weight="600" fill="#0E1B3A">Custom build</text>
+<rect x="60.0" y="250.0" width="466.7" height="87.2" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="82.0" y="287.0" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">Everything to write: auth, e-mail,</text><text x="82.0" y="314.5" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">PDF, admin</text>
+<rect x="60.0" y="351.2" width="466.7" height="58.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="82.0" y="387.6" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">Months before a first release</text>
+<rect x="566.7" y="150.0" width="466.7" height="80.0" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="800.0" y="199.1" text-anchor="middle" font-size="28" font-weight="600" fill="#0E1B3A">Dedicated LMS</text>
+<rect x="566.7" y="250.0" width="466.7" height="58.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="588.7" y="286.4" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">Learning only</text>
+<rect x="566.7" y="322.6" width="466.7" height="87.2" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="588.7" y="359.6" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">A second system for sales and</text><text x="588.7" y="387.1" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">billing</text>
+<rect x="566.7" y="423.8" width="466.7" height="58.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="588.7" y="460.2" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">Sync to maintain</text>
+<rect x="1073.3" y="150.0" width="466.7" height="80.0" rx="14" fill="#0E1B3A" stroke="#0E1B3A" stroke-width="2"/>
+<text x="1306.7" y="199.1" text-anchor="middle" font-size="28" font-weight="600" fill="#F6F5F0">Extend an ERP</text>
+<rect x="1073.3" y="250.0" width="466.7" height="87.2" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="1095.3" y="287.0" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">One database from sign-up to</text><text x="1095.3" y="314.5" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">certificate</text>
+<rect x="1073.3" y="351.2" width="466.7" height="58.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="1095.3" y="387.6" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">Native modules reused</text>
+<rect x="1073.3" y="423.8" width="466.7" height="58.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="1095.3" y="460.2" text-anchor="start" font-size="22" font-weight="400" fill="#0E1B3A">Only the domain concepts to write</text>
+</svg>

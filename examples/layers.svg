@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#C8A24A"/></marker><marker id="arrow-back" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#A32B2B"/></marker></defs>
+<rect width="100%" height="100%" fill="#F6F5F0"/>
+<text x="60" y="100" font-size="44" font-weight="600" fill="#0E1B3A">Defence in depth</text>
+<rect x="180.0" y="150.0" width="1240.0" height="123.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="202.0" y="205.6" text-anchor="start" font-size="26" font-weight="600" fill="#0E1B3A">Network</text><text x="202.0" y="244.1" text-anchor="start" font-size="18" fill="#5A6274" opacity="0.85">only required ports open, automatic ban on repeated failures</text>
+<rect x="180.0" y="291.6" width="1240.0" height="123.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="202.0" y="347.2" text-anchor="start" font-size="26" font-weight="600" fill="#0E1B3A">Transport</text><text x="202.0" y="385.7" text-anchor="start" font-size="18" fill="#5A6274" opacity="0.85">TLS everywhere, strict transport, content security policy</text>
+<rect x="180.0" y="433.2" width="1240.0" height="123.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="202.0" y="488.8" text-anchor="start" font-size="26" font-weight="600" fill="#0E1B3A">Media access</text><text x="202.0" y="527.2" text-anchor="start" font-size="18" fill="#5A6274" opacity="0.85">signed token checked by the proxy before any file is served</text>
+<rect x="180.0" y="574.8" width="1240.0" height="123.6" rx="14" fill="#0E1B3A" stroke="#0E1B3A" stroke-width="2"/>
+<text x="202.0" y="630.3" text-anchor="start" font-size="26" font-weight="600" fill="#F6F5F0">Application</text><text x="202.0" y="668.8" text-anchor="start" font-size="18" fill="#F6F5F0" opacity="0.85">server-side scoring, access rules per record</text>
+<rect x="180.0" y="716.4" width="1240.0" height="123.6" rx="14" fill="#FBFAF6" stroke="#C8A24A" stroke-width="2"/>
+<text x="202.0" y="771.9" text-anchor="start" font-size="26" font-weight="600" fill="#0E1B3A">Data</text><text x="202.0" y="810.4" text-anchor="start" font-size="18" fill="#5A6274" opacity="0.85">database never exposed outside the internal network, backups</text>
+</svg>

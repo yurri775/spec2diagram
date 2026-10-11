@@ -1,0 +1,6 @@
+{"type": "flow", "title": "Generate, validate, repair",
+ "nodes": [{"id": "src", "label": "Source document", "note": "official docs, open licence"},
+           {"id": "gen", "label": "Generate", "note": "model call", "accent": true},
+           {"id": "chk", "label": "Validate", "note": "named rule violations"},
+           {"id": "pub", "label": "Human review", "note": "then publish"}],
+ "edges": [{"from": "chk", "to": "gen", "label": "violations: repair only these"}]}

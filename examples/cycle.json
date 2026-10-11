@@ -1,0 +1,3 @@
+{"type": "cycle", "title": "The agent loop",
+ "nodes": [{"label": "Act", "note": "make a change"}, {"label": "Observe", "note": "run checks, read results"},
+           {"label": "Decide", "note": "next move, or stop"}, {"label": "Check", "note": "goal met? terminate"}]}
