@@ -37,6 +37,10 @@ python -m spec2diagram examples/flow.json -o flow.svg -o flow.pptx
 pytest
 ```
 
+The package job builds a wheel, installs it in a fresh environment outside
+the checkout, and verifies both exports. A successful run provides the wheel,
+SVG and PowerPoint example in the `verified-wheel-and-diagrams` CI artifact.
+
 ## Spec format
 
 ```json
